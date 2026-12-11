@@ -14,5 +14,5 @@
 ////double y = Math.Sin(angle) * Math.PI / 180);
 ////Console.WriteLine($"y={y:f2}");
 //double number = double .Parse(Console.ReadLine()`);
-//double y = Math.Exp(7 * number);
+//double y = Math.Exp(7 * number);   
 ////Console.WriteLine($"y={y:f2}"); 
