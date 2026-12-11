@@ -16,5 +16,3 @@
 //double number = double .Parse(Console.ReadLine()`);
 //double y = Math.Exp(7 * number);
 ////Console.WriteLine($"y={y:f2}"); 
-
-//Лаборат
